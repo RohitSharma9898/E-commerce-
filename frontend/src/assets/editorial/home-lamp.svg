@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#D8CCB8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.35">
+      <stop offset="0%" stop-color="#FFF7E0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFF7E0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7C992"/>
+      <stop offset="100%" stop-color="#9B753C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="390" r="270" fill="url(#glow)"/>
+  <ellipse cx="400" cy="765" rx="165" ry="20" fill="#18181B" opacity="0.2"/>
+  <!-- Travertine Base -->
+  <rect x="300" y="575" width="200" height="180" rx="14" fill="#EFE7D8" stroke="#D3C6B0" stroke-width="2"/>
+  <!-- Brass Stem -->
+  <rect x="386" y="455" width="28" height="120" fill="url(#brass)"/>
+  <!-- Opal Dome Shade -->
+  <path d="M225 460C225 352 303 272 400 272C497 272 575 352 575 460Z" fill="#FFFDF8" stroke="#E2D9C8" stroke-width="2"/>
+  <line x1="225" y1="460" x2="575" y2="460" stroke="url(#brass)" stroke-width="5"/>
+</svg>

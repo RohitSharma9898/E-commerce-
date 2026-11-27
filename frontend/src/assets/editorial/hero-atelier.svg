@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="55%" stop-color="#EDE5D6"/>
+      <stop offset="100%" stop-color="#DDD2BF"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="250" y1="0" x2="1150" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="plinthTop" x1="650" y1="490" x2="1280" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E5DAC6"/>
+    </linearGradient>
+    <linearGradient id="plinthFront" x1="650" y1="560" x2="1280" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFD3BE"/>
+      <stop offset="100%" stop-color="#C8B89E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6C98F"/>
+      <stop offset="50%" stop-color="#B9914E"/>
+      <stop offset="100%" stop-color="#8A6630"/>
+    </linearGradient>
+    <linearGradient id="charcoal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#323238"/>
+      <stop offset="100%" stop-color="#141418"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#18181B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#18181B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <polygon points="180,0 740,0 1320,900 580,900" fill="url(#sunbeam)"/>
+  <rect x="0" y="640" width="1600" height="260" fill="#E6DCCB" opacity="0.55"/>
+  <!-- Architectural arch backdrop -->
+  <path d="M900 900V290C900 168 998 70 1120 70C1242 70 1340 168 1340 290V900" stroke="#C8B99F" stroke-width="1.5" opacity="0.65"/>
+  <path d="M940 900V305C940 205 1020 125 1120 125C1220 125 1300 205 1300 305V900" fill="#F4EEE3" opacity="0.45"/>
+  <!-- Travertine Plinth -->
+  <polygon points="730,520 1310,520 1390,580 650,580" fill="url(#plinthTop)"/>
+  <rect x="650" y="580" width="740" height="320" fill="url(#plinthFront)"/>
+  <line x1="650" y1="580" x2="1390" y2="580" stroke="#F8F4EC" stroke-width="1.5"/>
+  <!-- Contact Shadows -->
+  <ellipse cx="965" cy="548" rx="145" ry="22" fill="url(#shadow)"/>
+  <ellipse cx="1220" cy="546" rx="75" ry="15" fill="url(#shadow)"/>
+  <!-- Ceramic Vessel -->
+  <path d="M1168 542C1162 470 1175 405 1196 365L1192 315H1248L1244 365C1265 405 1278 470 1272 542Z" fill="#FAF6EE" stroke="#D5C8B2" stroke-width="1.5"/>
+  <ellipse cx="1220" cy="315" rx="28" ry="6" fill="#DDD1BC"/>
+  <line x1="1192" y1="365" x2="1248" y2="365" stroke="url(#gold)" stroke-width="2"/>
+  <!-- Sculptural Studio Headphones -->
+  <path d="M845 435C845 335 905 275 965 275C1025 275 1085 335 1085 435" stroke="url(#charcoal)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M852 435C852 342 908 286 965 286C1022 286 1078 342 1078 435" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Left & Right Ear Cups -->
+  <rect x="815" y="420" width="66" height="114" rx="33" fill="url(#charcoal)"/>
+  <rect x="826" y="434" width="44" height="86" rx="22" stroke="url(#gold)" stroke-width="2.5" fill="#1F1F24"/>
+  <rect x="1049" y="420" width="66" height="114" rx="33" fill="url(#charcoal)"/>
+  <rect x="1060" y="434" width="44" height="86" rx="22" stroke="url(#gold)" stroke-width="2.5" fill="#1F1F24"/>
+  <!-- Fine Geometric Gold Accent Frame -->
+  <rect x="64" y="64" width="1472" height="772" stroke="#C5A059" stroke-opacity="0.22" stroke-width="1"/>
+</svg>

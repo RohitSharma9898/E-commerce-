@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E1D6C3"/>
+    </linearGradient>
+    <linearGradient id="light" x1="150" y1="0" x2="900" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <polygon points="100,0 520,0 980,750 420,750" fill="url(#light)"/>
+  <rect x="0" y="560" width="1200" height="190" fill="#DDD1BC"/>
+  <!-- Gallery Arches -->
+  <path d="M180 560V210C180 132 242 70 320 70C398 70 460 132 460 210V560" fill="#EFE8DA" stroke="#CABBA1" stroke-width="1.5"/>
+  <path d="M510 560V210C510 132 572 70 650 70C728 70 790 132 790 210V560" fill="#F6F1E7" stroke="#CABBA1" stroke-width="1.5"/>
+  <path d="M840 560V210C840 132 902 70 980 70C1058 70 1120 132 1120 210V560" fill="#EFE8DA" stroke="#CABBA1" stroke-width="1.5"/>
+  <!-- Plinths -->
+  <rect x="255" y="425" width="130" height="135" fill="#E8DEC9" stroke="#D2C4AC"/>
+  <rect x="575" y="380" width="150" height="180" fill="#EFE7D8" stroke="#D2C4AC"/>
+  <rect x="915" y="440" width="130" height="120" fill="#E8DEC9" stroke="#D2C4AC"/>
+  <!-- Sculptural Forms -->
+  <circle cx="650" cy="340" r="36" fill="#C5A059" opacity="0.85"/>
+  <rect x="298" y="355" width="44" height="70" rx="22" fill="#1E1E24"/>
+  <path d="M955 440C950 398 962 372 980 356C998 372 1010 398 1005 440Z" fill="#FAF8F4" stroke="#CBBFA8"/>
+</svg>

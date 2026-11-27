@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#E3D9C7"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5C78B"/>
+      <stop offset="55%" stop-color="#B28B49"/>
+      <stop offset="100%" stop-color="#7E5D2B"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D2D33"/>
+      <stop offset="100%" stop-color="#121216"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="160" y="690" width="480" height="190" rx="6" fill="#DFD4C0"/>
+  <rect x="160" y="690" width="480" height="16" fill="#F2ECE0"/>
+  <ellipse cx="400" cy="692" rx="150" ry="18" fill="#18181B" opacity="0.2"/>
+  <path d="M250 470C250 320 315 245 400 245C485 245 550 320 550 470" stroke="url(#dark)" stroke-width="28" stroke-linecap="round"/>
+  <path d="M262 470C262 332 322 260 400 260C478 260 538 332 538 470" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <rect x="206" y="455" width="84" height="162" rx="42" fill="url(#dark)"/>
+  <rect x="220" y="474" width="56" height="124" rx="28" stroke="url(#gold)" stroke-width="3" fill="#1D1D22"/>
+  <rect x="510" y="455" width="84" height="162" rx="42" fill="url(#dark)"/>
+  <rect x="524" y="474" width="56" height="124" rx="28" stroke="url(#gold)" stroke-width="3" fill="#1D1D22"/>
+  <circle cx="248" cy="536" r="10" fill="url(#gold)"/>
+  <circle cx="552" cy="536" r="10" fill="url(#gold)"/>
+</svg>

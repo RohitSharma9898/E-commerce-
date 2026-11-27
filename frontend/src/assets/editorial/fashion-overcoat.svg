@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#E8DFCE"/>
+    </linearGradient>
+    <linearGradient id="camel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C9A87D"/>
+      <stop offset="55%" stop-color="#A68255"/>
+      <stop offset="100%" stop-color="#7D5E38"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DFBE82"/>
+      <stop offset="100%" stop-color="#9A743B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <line x1="160" y1="180" x2="640" y2="180" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M400 180V220C400 228 410 236 420 242L535 292L575 565L518 575L492 385L482 785H318L308 385L282 575L225 565L265 292L380 242C390 236 400 228 400 220" fill="url(#camel)"/>
+  <path d="M352 252L400 355L448 252" stroke="#634828" stroke-width="3" fill="#8C6A3E"/>
+  <line x1="400" y1="355" x2="400" y2="785" stroke="#6B4F2C" stroke-width="2"/>
+  <circle cx="382" cy="435" r="5" fill="#2A2118"/>
+  <circle cx="382" cy="515" r="5" fill="#2A2118"/>
+  <rect x="315" y="555" width="170" height="16" rx="4" fill="#8C6A3E" stroke="#634828" stroke-width="1.5"/>
+</svg>

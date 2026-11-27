@@ -1,0 +1,101 @@
+/* Thrive Cart Luxury Design System Tokens — Ivory, Champagne Gold & Charcoal */
+
+:root {
+  color-scheme: light;
+
+  /* Surface & Canvas (Ivory & Warm White) */
+  --tc-bg: #faf8f4;
+  --tc-surface: #ffffff;
+  --tc-surface-muted: #f3efe6;
+  --tc-surface-hover: #eae3d5;
+  --tc-glass: rgba(250, 248, 244, 0.86);
+
+  /* Ink / Typography (Charcoal & Warm Stone) */
+  --tc-ink: #18181b;
+  --tc-ink-secondary: #3f3f46;
+  --tc-ink-muted: #6b675e;
+  --tc-ink-inverse: #faf8f4;
+
+  /* Borders */
+  --tc-border: #e7e1d5;
+  --tc-border-strong: #d3c9b6;
+
+  /* Brand & Champagne Gold Accents */
+  --tc-brand: #87622c;
+  --tc-brand-hover: #6f4f22;
+  --tc-brand-soft: rgba(135, 98, 44, 0.11);
+  --tc-accent: #c5a059;
+  --tc-accent-soft: rgba(197, 160, 89, 0.16);
+  --tc-highlight: #9f3e26;
+  --tc-highlight-soft: rgba(159, 62, 38, 0.1);
+
+  /* Semantic Feedback */
+  --tc-success: #1b6b45;
+  --tc-success-soft: rgba(27, 107, 69, 0.11);
+  --tc-warning: #a16207;
+  --tc-warning-soft: rgba(161, 98, 7, 0.12);
+  --tc-danger: #b91c1c;
+  --tc-danger-soft: rgba(185, 28, 28, 0.1);
+  --tc-info: #1e5f74;
+  --tc-info-soft: rgba(30, 95, 116, 0.11);
+
+  /* Typography */
+  --tc-font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --tc-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --tc-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --tc-font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Elevation / Shadows */
+  --tc-shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.04);
+  --tc-shadow-sm: 0 6px 16px -4px rgba(24, 24, 27, 0.06), 0 2px 6px -2px rgba(24, 24, 27, 0.03);
+  --tc-shadow-md: 0 14px 32px -8px rgba(24, 24, 27, 0.09), 0 4px 12px -4px rgba(24, 24, 27, 0.04);
+  --tc-shadow-lg: 0 26px 56px -14px rgba(24, 24, 27, 0.16), 0 10px 20px -8px rgba(24, 24, 27, 0.06);
+
+  /* Skeleton Shimmer */
+  --tc-skeleton-base: #ede8dd;
+  --tc-skeleton-shine: #f7f4ec;
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Obsidian Charcoal & Luminous Champagne */
+  --tc-bg: #0e0e11;
+  --tc-surface: #16161b;
+  --tc-surface-muted: #1f1f26;
+  --tc-surface-hover: #282832;
+  --tc-glass: rgba(14, 14, 17, 0.86);
+
+  --tc-ink: #f6f3ec;
+  --tc-ink-secondary: #d7d2c8;
+  --tc-ink-muted: #9e998e;
+  --tc-ink-inverse: #111114;
+
+  --tc-border: #2a2930;
+  --tc-border-strong: #3d3b45;
+
+  --tc-brand: #b58d4d;
+  --tc-brand-hover: #c9a365;
+  --tc-brand-soft: rgba(181, 141, 77, 0.16);
+  --tc-accent: #d8b878;
+  --tc-accent-soft: rgba(216, 184, 120, 0.16);
+  --tc-highlight: #e07a5f;
+  --tc-highlight-soft: rgba(224, 122, 95, 0.15);
+
+  --tc-success: #34d399;
+  --tc-success-soft: rgba(52, 211, 153, 0.14);
+  --tc-warning: #fbbf24;
+  --tc-warning-soft: rgba(251, 191, 36, 0.14);
+  --tc-danger: #f87171;
+  --tc-danger-soft: rgba(248, 113, 113, 0.14);
+  --tc-info: #60a5fa;
+  --tc-info-soft: rgba(96, 165, 250, 0.14);
+
+  --tc-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --tc-shadow-sm: 0 6px 16px -4px rgba(0, 0, 0, 0.4), 0 2px 6px -2px rgba(0, 0, 0, 0.25);
+  --tc-shadow-md: 0 14px 32px -8px rgba(0, 0, 0, 0.5), 0 4px 12px -4px rgba(0, 0, 0, 0.3);
+  --tc-shadow-lg: 0 26px 56px -14px rgba(0, 0, 0, 0.65), 0 10px 20px -8px rgba(0, 0, 0, 0.4);
+
+  --tc-skeleton-base: #1d1d24;
+  --tc-skeleton-shine: #282832;
+}
